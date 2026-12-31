@@ -2,7 +2,7 @@
 
 # DataScope
 
-[MIT License](LICENSE)
+[![Release v0.4.0](https://img.shields.io/badge/release-v0.4.0-007f79)](https://github.com/heyliwell/DataScope/releases/tag/v0.4.0) [![Python 3.13](https://img.shields.io/badge/Python-3.13-245681)](#start) [![MIT License](https://img.shields.io/badge/license-MIT-445066)](LICENSE)
 
 **图文数据质量审计与训练集、测试集重叠检测**
 
