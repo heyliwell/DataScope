@@ -1,0 +1,32 @@
+[
+  {
+    "row": 2,
+    "training_row": 5,
+    "transformation": "exact"
+  },
+  {
+    "row": 4,
+    "training_row": 10,
+    "transformation": "compressed"
+  },
+  {
+    "row": 6,
+    "training_row": 21,
+    "transformation": "scaled"
+  },
+  {
+    "row": 11,
+    "training_row": 32,
+    "transformation": "compressed"
+  },
+  {
+    "row": 16,
+    "training_row": 40,
+    "transformation": "scaled"
+  },
+  {
+    "row": 21,
+    "training_row": 54,
+    "transformation": "exact"
+  }
+]

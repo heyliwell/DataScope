@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+license = "MIT"
+license-files = ["LICENSE"]
+name = "datascope-audit"
+version = "0.4.0"
+description = "Local Parquet image-text quality audit and review"
+requires-python = ">=3.13,<3.14"
+dependencies = ["pyarrow==26.0.1", "Pillow==13.0.0"]
+
+[project.optional-dependencies]
+semantic = ["onnxruntime==1.32.0", "tokenizers==1.0.0", "numpy==2.5.5"]
+test = ["pytest==9.2.0", "coverage==7.18.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["desktop: requires a Tk desktop"]
+
